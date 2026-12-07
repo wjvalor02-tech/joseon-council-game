@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "app", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app", "run", "dev", "--", "--open=false"], "port": 5173 },
+    { "name": "reference", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app", "run", "reference"], "port": 5174 }
+  ]
+}

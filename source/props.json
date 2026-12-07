@@ -1,0 +1,106 @@
+{
+  "aiSpeed": {
+    "editor": "enum",
+    "options": [
+      "느리게",
+      "보통",
+      "빠르게"
+    ],
+    "default": "보통",
+    "tsType": "string",
+    "section": "진행"
+  },
+  "abolishCount": {
+    "editor": "int",
+    "default": 3,
+    "min": 1,
+    "max": 5,
+    "unit": "곳",
+    "tsType": "number",
+    "section": "진행"
+  },
+  "maxSpeeches": {
+    "editor": "int",
+    "default": 2,
+    "min": 1,
+    "max": 5,
+    "unit": "회",
+    "tsType": "number",
+    "section": "진행"
+  },
+  "councilMax": {
+    "editor": "int",
+    "default": 2,
+    "min": 0,
+    "max": 5,
+    "unit": "회",
+    "tsType": "number",
+    "section": "진행"
+  },
+  "councilSeconds": {
+    "editor": "int",
+    "default": 90,
+    "min": 15,
+    "max": 300,
+    "unit": "초",
+    "tsType": "number",
+    "section": "진행"
+  },
+  "prepMinutes": {
+    "editor": "int",
+    "default": 10,
+    "min": 3,
+    "max": 30,
+    "unit": "분",
+    "tsType": "number",
+    "section": "제한 시간"
+  },
+  "r1Minutes": {
+    "editor": "int",
+    "default": 6,
+    "min": 1,
+    "max": 20,
+    "unit": "분",
+    "tsType": "number",
+    "section": "제한 시간"
+  },
+  "r2Minutes": {
+    "editor": "int",
+    "default": 8,
+    "min": 1,
+    "max": 30,
+    "unit": "분",
+    "tsType": "number",
+    "section": "제한 시간"
+  },
+  "r3Minutes": {
+    "editor": "int",
+    "default": 3,
+    "min": 1,
+    "max": 20,
+    "unit": "분",
+    "tsType": "number",
+    "section": "제한 시간"
+  },
+  "joinUrl": {
+    "editor": "text",
+    "default": "https://wjvalor02-tech.github.io/joseon-debate-join/",
+    "tsType": "string",
+    "section": "원격 모둠"
+  },
+  "bgmVolume": {
+    "editor": "range",
+    "default": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "tsType": "number",
+    "section": "배경음악"
+  },
+  "bgmUrl": {
+    "editor": "text",
+    "default": "",
+    "tsType": "string",
+    "section": "배경음악"
+  }
+}

@@ -1,0 +1,14 @@
+:root{--red:#8B0000;--gold:#D4AF37;--ink:#1A1A1A;--paper:#F5F2EB;--teal:#2E6B5E;--lacquer:#140c09;--parch:#f1e6cc}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;word-break:keep-all;color:#efe3c6;font-family:"Noto Serif KR","Batang","바탕",serif;background-color:#120b08;background-image:radial-gradient(ellipse at 50% -10%,rgba(139,0,0,.55),transparent 55%),radial-gradient(ellipse at 50% 120%,rgba(0,0,0,.8),transparent 60%),repeating-linear-gradient(0deg,rgba(212,175,55,.035) 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,rgba(212,175,55,.035) 0 1px,transparent 1px 34px);background-attachment:fixed}
+a{color:#D4AF37}a:hover{color:#f3e2b3}
+textarea,input,button{font-family:inherit}
+textarea,input{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;background-color:#fffaf0}
+textarea::placeholder,input::placeholder{color:#7a6a55;-webkit-text-fill-color:#7a6a55}
+button:disabled{cursor:not-allowed;opacity:.5}
+@keyframes unroll{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes flicker{0%,100%{opacity:1}50%{opacity:.82}}
+@keyframes dot{0%,80%,100%{opacity:.2;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+@keyframes caret{0%,100%{opacity:1}50%{opacity:0}}
